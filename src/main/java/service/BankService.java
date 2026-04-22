@@ -33,7 +33,7 @@ public class BankService {
                 .orElseThrow(() -> new RuntimeException("Receiver not found"));
 
         if (sender.getBalance() < amount) {
-            throw new RuntimeException("Insufficient Balance ❌");
+            throw new RuntimeException("Insufficient Balance");
         }
 
         sender.setBalance(sender.getBalance() - amount);
